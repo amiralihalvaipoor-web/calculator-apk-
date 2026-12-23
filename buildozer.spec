@@ -8,11 +8,14 @@ version = 1.0
 requirements = python3,kivy
 orientation = portrait
 fullscreen = 0
+
 android.permissions =
 android.api = 35
 android.minapi = 23
 android.archs = arm64-v8a
-android.build_tools_version = 35.0.0
+android.sdk_path = /home/runner/android-sdk
+android.skip_update = True
+android.accept_sdk_license = True
 
 [buildozer]
 log_level = 2
